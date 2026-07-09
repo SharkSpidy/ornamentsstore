@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  /* Design tokens — Auréline */
+  --color-ivory: #FAF7F2;
+  --color-ivory-deep: #F1EAE0;
+  --color-blush: #E4D3C8;
+  --color-blush-soft: #EFE2D8;
+  --color-charcoal: #2B2521;
+  --color-charcoal-soft: #58504A;
+  --color-gold: #B08D57;
+  --color-gold-light: #C9A467;
+  --color-gold-deep: #8A6D3B;
+  --color-line: #DCD0C2;
+
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+}
+
+/* Signature: hairline gold divider used across the site */
+.gold-hr {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  border: none;
+}
+
+.gold-hr-left {
+  height: 1px;
+  width: 3rem;
+  background: var(--color-gold);
+  border: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible keyboard focus, on brand */
+:focus-visible {
+  outline: 1.5px solid var(--color-gold-deep);
+  outline-offset: 3px;
+}
